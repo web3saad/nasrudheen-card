@@ -8,4 +8,4 @@ GitHub Pages publishes the root of the `main` branch. Push updates to `main` to 
 
 ## Profile photo
 
-The card shows the initial "N" for now. To add a photo, save a square image as `assets/nasrudheen-portrait.jpg` and put `<img src="assets/nasrudheen-portrait.jpg" alt="Nasrudheen">` inside the `portrait-inner` div in `index.html`.
+The portrait is `assets/nasrudheen-portrait.jpg` (square).
