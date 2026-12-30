@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#56318a">
+  <meta name="description" content="Connect with Nasrudheen, Marketing at PTV RMC. Call, WhatsApp, email, visit the company website or save the contact.">
+  <title>Nasrudheen | PTV RMC</title>
+  <style>
+    :root{--green:#4b984d;--deep:#39215f;--purple:#56318a;--ink:#211b2b;--muted:#77717e;--line:#ece8f0;--paper:#fff;--bg:#f5f4f6}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 50% 0,#e9e4ef 0,transparent 56%),var(--bg);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);min-height:100vh;display:flex;justify-content:center;padding:28px 16px}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(100%,416px)}
+    .card{background:var(--paper);border:1px solid #eae7ed;border-radius:26px;overflow:hidden;box-shadow:0 20px 55px #33214b12,0 3px 10px #33214b08}
+    .hero{height:136px;position:relative;overflow:hidden;background:linear-gradient(118deg,#39215f 0%,#56318a 66%,#4b984d 100%)}
+    .hero:before{content:"";position:absolute;width:270px;height:270px;right:-98px;top:-180px;border:1px solid #ffffff36;border-radius:50%;box-shadow:0 0 0 24px #ffffff0d,0 0 0 48px #ffffff0a}
+    .hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#6caf62,#fff6 45%,#ffffff00)}
+    .brand{position:absolute;z-index:1;left:19px;top:16px;width:184px;min-height:76px;padding:6px 10px;background:#fff;border:1px solid #ffffffa8;border-radius:16px;display:flex;align-items:center;box-shadow:0 7px 20px #21143224}
+    .brand img{display:block;width:100%;height:auto;object-fit:contain}
+    .portrait{position:relative;margin:-57px auto 0;width:122px;height:122px;border-radius:50%;padding:4px;background:#fff;border:2px solid var(--green);box-shadow:0 9px 24px #183c2824;z-index:2}
+    .portrait-inner{height:100%;width:100%;border-radius:50%;overflow:hidden;background:linear-gradient(145deg,#c7d8c8,#799a7d 52%,#e0c1a2);position:relative}
+    .portrait-inner:before{content:"N";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:800;font-size:32px;letter-spacing:-.06em;text-shadow:0 2px 8px #18352660}
+    .portrait-inner img{height:100%;width:100%;object-fit:cover;object-position:center 23%;display:block;position:relative;z-index:1}
+    .portrait-inner:after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(0deg,#18352620,transparent 55%);pointer-events:none}
+    .identity{text-align:center;padding:15px 22px 0}
+    .eyebrow{color:var(--green);font-weight:750;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+    .identity h1{font-size:34px;line-height:1.1;letter-spacing:-.045em;margin:7px 0 5px}
+    .role{display:inline-flex;align-items:center;margin:0;color:var(--deep);background:#f3eff7;border:1px solid #ebe4f1;border-radius:999px;padding:6px 11px;font-size:10px;letter-spacing:.14em;font-weight:750;text-transform:uppercase}
+    .rule{height:3px;width:34px;border-radius:9px;background:linear-gradient(90deg,var(--purple),var(--green));margin:13px auto}
+    .company{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:#fbfafc;border:1px solid #eeeaf2;font-size:11px;font-weight:700}
+    .company i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px #4c9c501c}
+    .quick{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:18px 20px 18px}
+    .quick a{display:flex;flex-direction:column;align-items:center;gap:6px;color:#625b6a;font-size:10px;font-weight:550}
+    .icon{width:44px;height:44px;border-radius:14px;border:1px solid #e9e2ef;background:#f8f6fa;display:grid;place-items:center;color:var(--purple);transition:transform .18s,background .18s,border-color .18s}
+    .quick a:first-child .icon{background:#20bd60;color:white;border-color:#20bd60}
+    .quick a:hover .icon{transform:translateY(-2px);background:#eee6f4;border-color:#d9cbe5}
+    .quick a:first-child:hover .icon{background:#19aa55;border-color:#19aa55}
+    .quick svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .section{padding:0 18px 15px}
+    .label{font-size:9px;letter-spacing:.19em;text-transform:uppercase;color:#89818e;margin:0 0 8px 3px;font-weight:650}
+    .links{display:grid;gap:7px}
+    .link{display:flex;align-items:center;gap:11px;border:1px solid var(--line);border-radius:15px;padding:8px 11px;min-height:58px;transition:border-color .18s,transform .18s,box-shadow .18s}
+    .link:hover{border-color:#cbb9dc;transform:translateY(-1px);box-shadow:0 5px 14px #33214b0c}
+    .link-icon{width:36px;height:36px;flex:none;border-radius:11px;background:#f3eef7;color:var(--purple);display:grid;place-items:center}
+    .link-icon svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .link-copy{min-width:0;flex:1}
+    .link-copy b{display:block;font-size:11px;margin-bottom:3px;font-weight:700}
+    .link-copy span{display:block;color:var(--muted);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .arrow{color:#a494b3;font-size:19px;padding-right:2px}
+    .save{margin:0 18px 18px;width:calc(100% - 36px);min-height:52px;border:0;border-radius:15px;background:linear-gradient(105deg,#45276e,#56318a 68%,#4b914a);color:white;font-size:13px;font-weight:750;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 8px 18px #40266e26;cursor:pointer;transition:transform .18s,box-shadow .18s}
+    .save:hover{transform:translateY(-2px);box-shadow:0 11px 21px #40266e35}
+    .save svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .foot{text-align:center;margin:14px 0 0;color:#918a96;font-size:9px;letter-spacing:.22em}
+    .foot strong{color:var(--purple)}
+    @media(max-width:380px){body{padding:16px 11px}.identity h1{font-size:31px}.hero{height:130px}.brand{width:169px;min-height:70px;left:16px;top:15px}.quick{padding-left:15px;padding-right:15px}.section{padding-left:13px;padding-right:13px}.save{margin-left:13px;width:calc(100% - 26px)}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card" aria-label="Nasrudheen's digital business card">
+      <header class="hero">
+        <a class="brand" href="https://ptvrmc.com/" target="_blank" rel="noopener" aria-label="Visit PTV RMC"><img src="assets/ptvrmc-logo.png" alt="PTV RMC — Strength for Builders" fetchpriority="high"></a>
+      </header>
+      <div class="portrait"><div class="portrait-inner"></div></div>
+      <section class="identity">
+        <div class="eyebrow">Your construction partner</div>
+        <h1>Nasrudheen</h1>
+        <p class="role">Marketing</p><div class="rule"></div>
+        <div class="company"><i></i> PTV RMC <span style="color:#94a197">·</span> Strength for Builders</div>
+      </section>
+      <nav class="quick" aria-label="Quick contact actions">
+        <a href="https://wa.me/918086644490" target="_blank" rel="noopener" aria-label="WhatsApp Nasrudheen"><span class="icon"><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.3L3 20l1.2-4.8A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.3 8.2c.4 2.5 2.4 4.5 5 5l1.2-1.2 2 .9c-.1 1.1-.8 1.9-2 2-3.7-.4-6.8-3.4-7.2-7.2.1-1.1.9-1.8 2-2l.9 2-1.2 1.2Z"/></svg></span>WhatsApp</a>
+        <a href="tel:+918086644490" aria-label="Call Nasrudheen"><span class="icon"><svg viewBox="0 0 24 24"><path d="M7 3H4.8A1.8 1.8 0 0 0 3 4.9C3.6 13.8 10.2 20.4 19.1 21a1.8 1.8 0 0 0 1.9-1.8V17l-5-1.2-1.5 2a15 15 0 0 1-6.4-6.4l2-1.5L9 5 7 3Z"/></svg></span>Call</a>
+        <a href="https://instagram.com/ptvreadymix" target="_blank" rel="noopener" aria-label="Visit Instagram"><span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>Instagram</a>
+        <a href="mailto:ptventerprises4@gmail.com" aria-label="Email Nasrudheen"><span class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>Email</a>
+        <a href="https://ptvrmc.com/" target="_blank" rel="noopener" aria-label="Visit PTV RMC website"><span class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>Website</a>
+      </nav>
+      <section class="section"><p class="label">Get in touch</p><div class="links">
+        <a class="link" href="https://wa.me/918086644490" target="_blank" rel="noopener"><span class="link-icon"><svg viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.3L3 20l1.2-4.8A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M8.3 8.2c.4 2.5 2.4 4.5 5 5l1.2-1.2 2 .9c-.1 1.1-.8 1.9-2 2-3.7-.4-6.8-3.4-7.2-7.2.1-1.1.9-1.8 2-2l.9 2-1.2 1.2Z"/></svg></span><span class="link-copy"><b>WhatsApp</b><span>+91 80866 44490</span></span><span class="arrow">›</span></a>
+        <a class="link" href="tel:+918086644490"><span class="link-icon"><svg viewBox="0 0 24 24"><path d="M7 3H4.8A1.8 1.8 0 0 0 3 4.9C3.6 13.8 10.2 20.4 19.1 21a1.8 1.8 0 0 0 1.9-1.8V17l-5-1.2-1.5 2a15 15 0 0 1-6.4-6.4l2-1.5L9 5 7 3Z"/></svg></span><span class="link-copy"><b>Call</b><span>+91 80866 44490</span></span><span class="arrow">›</span></a>
+        <a class="link" href="mailto:ptventerprises4@gmail.com"><span class="link-icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><span class="link-copy"><b>Email</b><span>ptventerprises4@gmail.com</span></span><span class="arrow">›</span></a>
+        <a class="link" href="https://instagram.com/ptvreadymix" target="_blank" rel="noopener"><span class="link-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span><span class="link-copy"><b>Instagram</b><span>@ptvreadymix</span></span><span class="arrow">›</span></a>
+        <a class="link" href="https://ptvrmc.com/" target="_blank" rel="noopener"><span class="link-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="link-copy"><b>PTV RMC Website</b><span>ptvrmc.com</span></span><span class="arrow">›</span></a>
+      </div></section>
+      <button class="save" id="saveContact"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M19 8v6m-3-3h6"/></svg>Save Contact</button>
+    </article>
+    <footer class="foot">TAP · CONNECT · <strong>PTV RMC</strong></footer>
+  </main>
+  <script>
+    document.getElementById('saveContact').addEventListener('click', () => {
+      const vcard = [
+        'BEGIN:VCARD','VERSION:3.0','N:PTV RMC;Nasrudheen;;;','FN:Nasrudheen PTV RMC',
+        'ORG:PTV RMC','TITLE:Marketing','TEL;TYPE=CELL,VOICE:+918086644490',
+        'EMAIL;TYPE=WORK:ptventerprises4@gmail.com','URL:https://ptvrmc.com/',
+        'NOTE:WhatsApp: +91 80866 44490 | Instagram: @ptvreadymix','END:VCARD'
+      ].join('\r\n');
+      const file = new Blob([vcard], {type:'text/vcard;charset=utf-8'});
+      const url = URL.createObjectURL(file), link = document.createElement('a');
+      link.href = url; link.download = 'Nasrudheen.vcf'; document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
